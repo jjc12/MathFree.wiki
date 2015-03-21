@@ -12,7 +12,7 @@ Declare a `SquareMatrix` with an integer dimension. If the dimension is less tha
 
 **How to do it** `SquareMatrix yourMatrix(3)`; `SquareMatrix(-4)`
 
-**Initialize a `SquareMatrix` with another `SquareMatrix` values**
+**Initialize a** `SquareMatrix` **with another `SquareMatrix` values**
 
     SquareMatrix(const SquareMatrix& m);  
 
