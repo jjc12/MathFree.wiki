@@ -1,6 +1,6 @@
 # MatrixFree
 
-Welcome to MatrixFree's `SquareMatrix` user guide. Displayed blow are the functions that the `SquareMatrix` class contains and their usage.  
+Welcome to MatrixFree's `SquareMatrix` user guide. Displayed blow are the functions that the `SquareMatrix` class contains and their usage. When the phrase "an nxn matrix" or "an nx1 vector" is read, it means the matrix has dimension n and the vector has n entries, respectively.
 
 **Initialize a** `SquareMatrix`
 
@@ -10,7 +10,7 @@ Welcome to MatrixFree's `SquareMatrix` user guide. Displayed blow are the functi
 
 Declare a `SquareMatrix` with an integer dimension. If the dimension is less than one, the `SquareMatrix` will have a dimension of one. The keyword `explicit` means that you must use parentheses to initialize the `SquareMatrix` and not an equal sign. If the dimension is not an integer, the program won't run. This is because the `delete` keyword on the last two functions implies that if the parameter is not an integer, it won't create the function.
 
-**How to do it** `SquareMatrix yourMatrix(3)`; `SquareMatrix(-4)`
+**How to do it** `SquareMatrix yourMatrix(3);`, `SquareMatrix(-4);`
 
 **Initialize a** `SquareMatrix` **with values of another** `SquareMatrix`
 
@@ -148,8 +148,19 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 *		//calculates the inverse of matrix
 		//returns original if no inverse exists
-		SquareMatrix inverse();
 
-*		//given an nx1 vector b
-		//calculates x-transpose in Ax = b
-		std::vector<double> xVec(std::vector<double> bVec);
+**Calculate the inverse of a matrix** 
+
+    SquareMatrix inverse();
+
+Calculates the inverse of a matrix. If the determinant of the `SquareMatrix` is zero, the inverse doesn't exist, and the result will be the same `SquareMatrix`. 
+
+**How to do it** `SquareMatrix inverseMatrix = mySqMatrix.inverse();`
+
+**Solve Ax = b**
+
+    std::vector<double> xVec(std::vector<double> bVec);
+
+Finds the solution to the linear system. If the parameter vector has a different number of entries than `A`'s number of columns (where `A` is of type `SquareMatrix`, the result will be a 1-dimension zero vector with n entries. If there is no solution, a 1-dimension zero vector will also be returned. If there is more than one solution, the free variable will be set to zero.
+
+**How to do it** `std::vector<double> solutionVector = A*x` where `A` is a `SquareMatrix` and `x` is a `vector` of doubles. The `solutionVector` will be in the form 1xn, also known as the transpose of the solution.
