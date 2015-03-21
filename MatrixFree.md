@@ -1,13 +1,22 @@
+# MatrixFree
+
 Welcome to the MatrixFree user guide. Displayed blow are the functions that the MatrixFree class contains and their usage.  
+
+**Initialize a matrix**
 
     explicit SquareMatrix(int dimension = 1);  
 Declare a `SquareMatrix` with an integer dimension. If the dimension is less than one, the `SquareMatrix` will have a dimension of one. If the dimension is not an integer, the program won't run. The keyword `explicit` means that you must use parentheses to initialize the matrix and not an equal sign.
 
-Legal: `SquareMatrix yourMatrix(3)`, `SquareMatrix(-4)`  
-Illegal: `SquareMatrix yourMatrix(2.5)`, `SquareMatrix yourMatrix = 4`
+Legal: `SquareMatrix yourMatrix(3)`; `SquareMatrix(-4)`  
+Illegal: `SquareMatrix yourMatrix(2.5)`; `SquareMatrix yourMatrix = 4`
 
-*		//copy constructor
-		SquareMatrix(const SquareMatrix& m);
+**Initialize a matrix to another matrix's values**
+
+    SquareMatrix(const SquareMatrix& m);  
+Declare a `SquareMatrix` and set it equal to another matrix. The newly-declared matrix will have the same dimensions as the matrix on the right side of the equation.
+
+Legal: `SquareMatrix yourMatrix = anotherMatrix` where `anotherMatrix` is of type `SquareMatrix`
+Illegal: `SquareMatrix yourMatrix = notASqMatrix` or `SquareMatrix yourMatrix(someDimension) = notASqMatrix` where `someDimension` is an integer and `notASqMatrix` is not a `SquareMatrix` object
 
 *		//assignment operator overload
 		SquareMatrix operator=(const SquareMatrix& m);
