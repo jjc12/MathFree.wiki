@@ -16,7 +16,7 @@ Illegal: `SquareMatrix yourMatrix(2.5)`; `SquareMatrix yourMatrix = 4`
 Declare a `SquareMatrix` and set it equal to another matrix. The newly-declared matrix will have the same dimensions as the matrix on the right side of the equation.
 
 Legal: `SquareMatrix yourMatrix = anotherMatrix` where `anotherMatrix` is of type `SquareMatrix`  
-Illegal: `SquareMatrix yourMatrix = notASqMatrix` or `SquareMatrix yourMatrix(someDimension) = notASqMatrix` where `someDimension` is an integer and `notASqMatrix` is not a `SquareMatrix` object
+Illegal: `SquareMatrix yourMatrix = notASqMatrix` **or** `SquareMatrix yourMatrix(someDimension) = anyObject` where `someDimension` is an integer, `notASqMatrix` is not a `SquareMatrix` object, and `anyObject` is any object type (even a `SquareMatrix`)
 
 *		//assignment operator overload
 		SquareMatrix operator=(const SquareMatrix& m);
