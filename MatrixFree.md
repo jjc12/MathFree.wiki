@@ -10,7 +10,7 @@ Welcome to MatrixFree's `SquareMatrix` user guide. Displayed blow are the functi
 
 Declare a `SquareMatrix` with an integer dimension. If the dimension is less than one, the `SquareMatrix` will have a dimension of one. The keyword `explicit` means that you must use parentheses to initialize the `SquareMatrix` and not an equal sign. If the dimension is not an integer, the program won't run. This is because the `delete` keyword on the last two functions implies that if the parameter is not an integer, it won't create the function.
 
-**How to do it** `SquareMatrix yourMatrix(3);`, `SquareMatrix(-4);`
+**How to do it** `SquareMatrix yourMatrix(3);`, `SquareMatrix yourMatrix(-4);`
 
 **Initialize a** `SquareMatrix` **with values of another** `SquareMatrix`
 
