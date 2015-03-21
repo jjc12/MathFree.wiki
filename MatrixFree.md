@@ -1,9 +1,9 @@
-Welcome to the MatrixFree user guide. Displayed blow are the functions that the MatrixFree class contains and their usage.
+Welcome to the MatrixFree user guide. Displayed blow are the functions that the MatrixFree class contains and their usage.  
 
-*		explicit SquareMatrix(int dimension = 1);
+    explicit SquareMatrix(int dimension = 1);  
 Declare a `SquareMatrix` with an integer dimension. If the dimension is less than one, the `SquareMatrix` will have a dimension of one. If the dimension is not an integer, the program won't run. The keyword `explicit` means that you must use parentheses to initialize the matrix and not an equal sign.
 
-Legal: `SquareMatrix yourMatrix(3)`, `SquareMatrix(-4)`
+Legal: `SquareMatrix yourMatrix(3)`, `SquareMatrix(-4)`  
 Illegal: `SquareMatrix yourMatrix(2.5)`, `SquareMatrix yourMatrix = 4`
 
 *		//copy constructor
