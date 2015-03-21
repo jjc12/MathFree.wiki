@@ -2,7 +2,7 @@
 
 Welcome to MatrixFree's `SquareMatrix` user guide. Displayed blow are the functions that the `SquareMatrix` class contains and their usage.  
 
-**Initialize a `SquareMatrix`**
+**Initialize a** `SquareMatrix`
 
     explicit SquareMatrix(int dimension = 1);
     explicit SquareMatrix(double&& dimension) = delete;
