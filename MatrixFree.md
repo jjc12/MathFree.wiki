@@ -125,7 +125,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 **Get an (n-1)x(n-1) submatrix of a** `SquareMatrix` **by eliminating one row and one column**
 
-  SquareMatrix submatrix(int row, int column) const;
+    SquareMatrix submatrix(int row, int column) const;
 
 Returns a `SquareMatrix` one dimension smaller. If the original dimension was one, it returns a 1-dimensional zero matrix. If the `row` and `column` are greater than the dimension, the submatrix is the original `SquareMatrix`. 
 
