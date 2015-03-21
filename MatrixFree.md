@@ -123,8 +123,13 @@ will cause a runtime error (meaning the program will compile but not finish runn
 		SquareMatrix& rowMul(int rownum1, double multiplier);
 		SquareMatrix& rowSwap(int rownum1, int rownum2);
 
-*		//obtain submatrix by eliminating row, column
-		SquareMatrix Submatrix(int row, int column) const;
+**Get an (n-1)x(n-1) submatrix of a** `SquareMatrix` **by eliminating one row and one column**
+
+  SquareMatrix submatrix(int row, int column) const;
+
+Returns a `SquareMatrix` one dimension smaller. If the original dimension was one, it returns a 1-dimensional zero matrix. If the `row` and `column` are greater than the dimension, the submatrix is the original `SquareMatrix`. 
+
+**How to do it** `SquareMatrix subMatrix = existingSqMatrix.submatrix(someint_one, someint_two)` where `existingSqMatrix` is a `SquareMatrix` and `someint_one`, `someint_two` are integers.
 
 *		//transformations for 2d matrices
 		SquareMatrix horizontalShear(double multiplier) const;
@@ -138,18 +143,23 @@ will cause a runtime error (meaning the program will compile but not finish runn
 		SquareMatrix rowEchelon() const;
 		SquareMatrix reducedRowEchelon() const;
 
-*		//determinant for nxn square matrices
-		//calculates it recursively
-		double getDeterminant();
+**Get a determinant of a** `SquareMatrix`
 
-*		//returns true if matrix contains L.I. columns
-		//false if a column is a multiple of another.
-		bool isLinearlyIndependent();
+    double getDeterminant();
 
-*		//calculates the inverse of matrix
-		//returns original if no inverse exists
+Returns the determinant of a `SquareMatrix` of any dimension.
 
-**Calculate the inverse of a matrix** 
+**How to do it** `double determinant = myMatrix.getDeterminant();` where `myMatrix` is a `SquareMatrix`.
+
+**Check if a** `SquareMatrix` **is linearly independent**
+
+   bool isLinearlyIndependent();
+
+Returns `true` if `SquareMatrix` is linearly independent; false otherwise.
+
+**How to do it** `bool isLI = someSqMatrix.isLinearlyIndependent();` where `someSqMatrix` is a `SquareMatrix`.
+
+**Calculate the inverse of a** `SquareMatrix` 
 
     SquareMatrix inverse();
 
