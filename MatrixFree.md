@@ -176,14 +176,51 @@ Returns a `SquareMatrix` one dimension smaller. If the original dimension was on
 
 **How to do it** `SquareMatrix subMatrix = existingSqMatrix.submatrix(someint_one, someint_two)` where `existingSqMatrix` is a `SquareMatrix` and `someint_one`, `someint_two` are integers.
 
-**Apply a horizontal shear to a vector**
+**Apply a horizontal shear to a** `vector`
 
-    std::vector<double> horizontalShear(double multiplier, std::vector<double> myVector) const;
-    std::vector<double> verticalShear(double multiplier, std::vector<double> myVector) const;
-    std::vector<double> horizontalFlip(double multiplier, std::vector<double> myVector) const;
-    std::vector<double> verticalFlip(double multiplier, std::vector<double> myVector) const;
-    std::vector<double> squeezeMap(double multiplier, std::vector<double> myVector) const;
-    std::vector<double> rotation(double multiplier, std::vector<double> myVector) const;
+    static std::vector<double> horizontalShear(double multiplier, std::vector<double> myVector);
+
+Since the function is declared `static`, no `SquareMatrix` object is needed (see below).
+
+**How to do it** std::vector<double> myNewVector = SquareMatrix.horizontalShear(3, someVector); where `someVector` is a `vector` of three `doubles` and it is sheared horizontally by a factor of three.
+
+**Apply a vertical shear to a** `vector`
+
+    static std::vector<double> verticalShear(double multiplier, std::vector<double> myVector);
+
+Since the function is declared `static`, no `SquareMatrix` object is needed (see below).
+
+**How to do it** std::vector<double> myNewVector = SquareMatrix.verticalShear(3, someVector); where `someVector` is a `vector` of three `doubles` and it is sheared vertically by a factor of three.
+
+
+**Apply a horizontal flip to a** `vector`
+
+    static std::vector<double> horizontalFlip(std::vector<double> myVector);
+
+Since the function is declared `static`, no `SquareMatrix` object is needed (see below).
+
+**How to do it** std::vector<double> myNewVector = SquareMatrix.horizontalFlip(someVector); where `someVector` is a `vector` of three `doubles` and it is reflected across the y-axis.
+
+**Apply a vertical flip to a** `vector`
+
+    static std::vector<double> verticalFlip(double multiplier, std::vector<double> myVector);
+
+Since the function is declared `static`, no `SquareMatrix` object is needed (see below).
+
+**How to do it** std::vector<double> myNewVector = SquareMatrix.verticalFlip(someVector); where `someVector` is a vector of three `doubles` and it is reflected across the x-axis.
+
+
+    static std::vector<double> squeezeMap(double multiplier, std::vector<double> myVector);
+
+Since the function is declared `static`, no `SquareMatrix` object is needed (see below).
+
+**How to do it** std::vector<double> myNewVector = SquareMatrix.squeezeMap(1.2, someVector); where `someVector` is a vector of three `doubles` and it is "squeezed" by a factor of 1.2.
+
+    static std::vector<double> rotation(double multiplier, std::vector<double> myVector);
+
+Since the function is declared `static`, no `SquareMatrix` object is needed (see below).
+
+**How to do it** std::vector<double> myNewVector = SquareMatrix.horizontalShear(3, someVector); where `someVector` is a vector of three `doubles` and it is sheared horizontally by a factor of three.
 
 **Get the row echelon form (REF) of a** `SquareMatrix`
 
