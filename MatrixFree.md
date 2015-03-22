@@ -1,6 +1,6 @@
 # MatrixFree
 
-Welcome to MatrixFree's `SquareMatrix` user guide. Displayed blow are the functions that the `SquareMatrix` class contains and their usage. When the phrase "an nxn matrix" or "an nx1 vector" is read, it means the matrix has dimension n and the vector has n entries, respectively.
+This is the MatrixFree's `SquareMatrix` user guide. Displayed blow are the functions that the `SquareMatrix` class contains and their usage. When the phrase "an nxn matrix" or "an nx1 vector" is read, it means the matrix has dimension n and the vector has n entries, respectively.
 
 **Initialize a** `SquareMatrix`
 
@@ -107,14 +107,23 @@ will cause a runtime error (meaning the program will compile but not finish runn
 		void consoleInput();
 		void fileInput(std::string filename);
 
-*		//displays the matrix on the console
-		void Show() const;
+**Display a** `SquareMatrix` **on the console**
 
-*		//gets dimension of matrix
-		int getDimension() const;
+    void Show() const;
 
-*		//returns transpose
-		SquareMatrix Transpose() const;
+**How to do it** `yourMatrix.Show()` where `yourMatrix` is a `SquareMatrix`.
+
+**Get the dimension of a** `SquareMatrix`
+
+    int getDimension() const;
+
+**How to do it** `int theDimension = yourMatrix.getDimension()` where `yourMatrix` is a `SquareMatrix`.
+
+**Get the transpose of a** `SquareMatrix`
+
+    SquareMatrix transpose() const;
+
+**How to do it** `SquareMatrix sqMatrixTranspose = yourMatrix.transpose();` where `yourMatrix` is a `SquareMatrix`.
 
 *		//row operations; multiplier multiplies rownum2 and performs
 		//a specific operation and modifies the SAME matrix.
@@ -139,9 +148,17 @@ Returns a `SquareMatrix` one dimension smaller. If the original dimension was on
 		SquareMatrix squeezeMap(double multiplier) const;
 		SquareMatrix rotation(double angle) const;
 
-*		//row reduce the matrix
-		SquareMatrix rowEchelon() const;
-		SquareMatrix reducedRowEchelon() const;
+**Get the row echelon form (REF) of a** `SquareMatrix`
+
+    SquareMatrix rowEchelon() const;
+
+**How to do it** `SquareMatrix newSqMatrix = yourMatrix.rowEchelon();` where `yourMatrix` is a `SquareMatrix`.
+
+**Get the row-reduced echelon form (RREF) of a** `SquareMatrix`
+
+    SquareMatrix rowReducedEchelon() const;
+
+**How to do it** `SquareMatrix newSqMatrix = yourMatrix.rowReducedEchelon();` where `yourMatrix` is a `SquareMatrix`.
 
 **Get a determinant of a** `SquareMatrix`
 
