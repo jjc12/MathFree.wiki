@@ -103,15 +103,25 @@ If you attempt to perform one of the above binary operands on a newly created ob
 
 will cause a runtime error (meaning the program will compile but not finish running).
 
-*		//allows the user to input values into the matrix.
+**Input values into the** `SquareMatrix` **using the console**
+
 		void consoleInput();
-		void fileInput(std::string filename);
+
+**How to do it** `yourMatrix.consoleInput();` where `yourMatrix` is a `SquareMatrix`. If you attempt to input invalid values into the console (i.e. not a `double`), you will be prompted to re-enter a value.
+
+**Input values into the** `SquareMatrix` **using a file**
+
+    void fileInput(std::string filename);
+
+**How to do it** `yourMatrix.fileInput();` where `yourMatrix` is a `SquareMatrix`. *Make sure the file is in the same directory as your `.cpp` and `.h` files. Also, make sure that only numbers are included in the files, or you'll receive an error. The numbers should be separated by spaces. 
+
+For example, suppose you had a file (in the same directory as your `.cpp` and `.h` file) called "matfile.txt" with the line "3 4 5 64 4 3 2 2 3 10". Initializing a `SquareMatrix yourMatrix(3)` followed by the line `yourMatrix.txt` would create the matrix with the values `3, 4, 5; 64, 4, 3; 2, 2, 3` (where comma separates row elements and a semicolon indicates a new row). Initializing a `SquareMatrix yourMatrix(4)` followed by the same line creates `3, 4, 5, 64; 4, 3, 2, 2; 3, 0, 0, 0; 0, 0, 0, 0`.
 
 **Display a** `SquareMatrix` **on the console**
 
-    void Show() const;
+    void show() const;
 
-**How to do it** `yourMatrix.Show()` where `yourMatrix` is a `SquareMatrix`.
+**How to do it** `yourMatrix.show()` where `yourMatrix` is a `SquareMatrix`.
 
 **Get the dimension of a** `SquareMatrix`
 
@@ -140,7 +150,7 @@ Returns a `SquareMatrix` one dimension smaller. If the original dimension was on
 
 **How to do it** `SquareMatrix subMatrix = existingSqMatrix.submatrix(someint_one, someint_two)` where `existingSqMatrix` is a `SquareMatrix` and `someint_one`, `someint_two` are integers.
 
-*		//transformations for 2d matrices
+**
 		SquareMatrix horizontalShear(double multiplier) const;
 		SquareMatrix verticalShear(double multiplier) const;
 		SquareMatrix horizontalFlip(double multiplier) const;
