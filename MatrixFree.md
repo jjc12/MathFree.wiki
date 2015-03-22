@@ -1,6 +1,6 @@
 # MatrixFree
 
-This is the MatrixFree's `SquareMatrix` user guide. Displayed blow are the functions that the `SquareMatrix` class contains and their usage. When the phrase "an nxn matrix" or "an nx1 vector" is read, it means the matrix has dimension n and the vector has n entries, respectively.
+This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the functions that the `SquareMatrix` class contains and their usage. When the phrase "an nxn matrix" or "an nx1 vector" is read, it means the matrix has dimension n and the vector has n entries, respectively.
 
 **Initialize a** `SquareMatrix`
 
@@ -135,12 +135,38 @@ For example, suppose you had a file (in the same directory as your `.cpp` and `.
 
 **How to do it** `SquareMatrix sqMatrixTranspose = yourMatrix.transpose();` where `yourMatrix` is a `SquareMatrix`.
 
-*		//row operations; multiplier multiplies rownum2 and performs
-		//a specific operation and modifies the SAME matrix.
-		SquareMatrix& rowAdd(int rownum1, int rownum2, double multiplier = 1);
-		SquareMatrix& rowNeg(int rownum1, int rownum2, double multiplier = 1);
-		SquareMatrix& rowMul(int rownum1, double multiplier);
-		SquareMatrix& rowSwap(int rownum1, int rownum2);
+**Add a row to another in the same** `SquareMatrix`
+
+    SquareMatrix& rowAdd(int rownum1, int rownum2, double multiplier = 1);
+
+If `rownum1` or `rownum2` is greater than the dimension, or less than one, no operation will be performed. 
+
+**How to do it** `yourMatrix.rowAdd(2, 3, 5);` where `yourMatrix` is a `SquareMatrix` that is adding 5 times row 3 to row 2. Note that the `&` at the beginning implies that `yourMatrix` will be changed.
+
+**Subtract a row from another in the same** `SquareMatrix`
+
+    SquareMatrix& rowNeg(int rownum1, int rownum2, double multiplier = 1);
+
+
+If `rownum1` or `rownum2` is greater than the dimension, or less than one, no operation will be performed. 
+
+**How to do it** `yourMatrix.rowNeg(2, 2, 5);` where `yourMatrix` is a `SquareMatrix` that is subtracting 3.2 times row 2 to row 2. Note that the `&` at the beginning implies that `yourMatrix` will be changed.
+
+**Multiply a row in a** `SquareMatrix`
+
+    SquareMatrix& rowMul(int rownum1, double multiplier);
+
+If `rownum1` is greater than the dimension, or less than one, no operation will be performed. 
+
+**How to do it** `yourMatrix.rowAdd(2, 3, 5);` where `yourMatrix` is a `SquareMatrix` that is adding 5 times row 3 to row 2. Note that the `&` at the beginning implies that `yourMatrix` will be changed.
+
+**Swap a row with another in the same** `SquareMatrix`
+ 
+    SquareMatrix& rowSwap(int rownum1, int rownum2);
+
+If `rownum1` or `rownum2` is greater than the dimension, or less than one, no operation will be performed. 
+
+**How to do it** `yourMatrix.rowSwap(2, 3);` where `yourMatrix` is a `SquareMatrix` that is swapping row 3 with row 2. `yourMatrix.rowSwap(3, 2)` performs the same effect. Note that the `&` at the beginning implies that `yourMatrix` will be changed.
 
 **Get an (n-1)x(n-1) submatrix of a** `SquareMatrix` **by eliminating one row and one column**
 
@@ -150,7 +176,7 @@ Returns a `SquareMatrix` one dimension smaller. If the original dimension was on
 
 **How to do it** `SquareMatrix subMatrix = existingSqMatrix.submatrix(someint_one, someint_two)` where `existingSqMatrix` is a `SquareMatrix` and `someint_one`, `someint_two` are integers.
 
-**
+
 		SquareMatrix horizontalShear(double multiplier) const;
 		SquareMatrix verticalShear(double multiplier) const;
 		SquareMatrix horizontalFlip(double multiplier) const;
