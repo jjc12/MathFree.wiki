@@ -176,13 +176,14 @@ Returns a `SquareMatrix` one dimension smaller. If the original dimension was on
 
 **How to do it** `SquareMatrix subMatrix = existingSqMatrix.submatrix(someint_one, someint_two)` where `existingSqMatrix` is a `SquareMatrix` and `someint_one`, `someint_two` are integers.
 
+**Apply a horizontal shear to a vector**
 
-		SquareMatrix horizontalShear(double multiplier) const;
-		SquareMatrix verticalShear(double multiplier) const;
-		SquareMatrix horizontalFlip(double multiplier) const;
-		SquareMatrix verticalFlip(double multiplier) const;
-		SquareMatrix squeezeMap(double multiplier) const;
-		SquareMatrix rotation(double angle) const;
+    std::vector<double> horizontalShear(double multiplier, std::vector<double> myVector) const;
+    std::vector<double> verticalShear(double multiplier, std::vector<double> myVector) const;
+    std::vector<double> horizontalFlip(double multiplier, std::vector<double> myVector) const;
+    std::vector<double> verticalFlip(double multiplier, std::vector<double> myVector) const;
+    std::vector<double> squeezeMap(double multiplier, std::vector<double> myVector) const;
+    std::vector<double> rotation(double multiplier, std::vector<double> myVector) const;
 
 **Get the row echelon form (REF) of a** `SquareMatrix`
 
