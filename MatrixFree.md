@@ -227,3 +227,11 @@ Calculates the inverse of a matrix. If the determinant of the `SquareMatrix` is 
 Finds the solution to the linear system. If the parameter vector has a different number of entries than `A`'s number of columns (where `A` is of type `SquareMatrix`, the result will be a 1-dimension zero vector with n entries. If there is no solution, a 1-dimension zero vector will also be returned. If there is more than one solution, the free variable will be set to one, and you'll receive the kernel of the matrix.
 
 **How to do it** `std::vector<double> solutionVector = A*x;` where `A` is a `SquareMatrix` and `x` is a `vector` of doubles. The `solutionVector` will be in the form 1xn, also known as the transpose of the solution.
+
+**Calculate the null space (kernel) of a** `SquareMatrix`
+
+    std::vector<double> nullSpace();
+
+Solves Ax = 0, except it gives you a non-trivial solution.
+
+**How to do it** `std::vector<double> kernelVector = myMatrix.nullSpace();` where `myMatrix` is a `SquareMatrix`.
