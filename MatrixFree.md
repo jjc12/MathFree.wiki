@@ -114,7 +114,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 **Input values into the** `SquareMatrix` **using a file**
 
-    void fileInput(std::string filename);
+    void fileInput(const std::string& filename);
 
 > *Make sure the file is in the same directory as your `.cpp` and `.h` files. Also, make sure that only numbers are included in the files, or you'll receive an error. The numbers should be separated by spaces. 
 
@@ -183,7 +183,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 **Translate a** `vector`
 
-    static std::vector<double> horizontalShear(double x, double y, std::vector<double> myVector);
+    static std::vector<double> horizontalShear(double x, double y, const std::vector<double>& myVector);
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
@@ -191,7 +191,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 **Apply a horizontal shear to a** `vector`
 
-    static std::vector<double> horizontalShear(double multiplier, std::vector<double> myVector);
+    static std::vector<double> horizontalShear(double multiplier, const std::vector<double>& myVector);
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
@@ -199,7 +199,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 **Apply a vertical shear to a** `vector`
 
-    static std::vector<double> verticalShear(double multiplier, std::vector<double> myVector);
+    static std::vector<double> verticalShear(double multiplier, const std::vector<double>& myVector);
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
@@ -208,7 +208,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 **Apply a horizontal flip to a** `vector`
 
-    static std::vector<double> horizontalFlip(std::vector<double> myVector);
+    static std::vector<double> horizontalFlip(const std::vector<double>& myVector);
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
@@ -216,7 +216,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 **Apply a vertical flip to a** `vector`
 
-    static std::vector<double> verticalFlip(double multiplier, std::vector<double> myVector);
+    static std::vector<double> verticalFlip(double multiplier, const std::vector<double>& myVector);
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
@@ -224,7 +224,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 **Apply a squeeze operation to a** `vector`
 
-    static std::vector<double> squeezeMap(double multiplier, std::vector<double> myVector);
+    static std::vector<double> squeezeMap(double multiplier, const std::vector<double>& myVector);
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
@@ -232,7 +232,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 **Apply a rotation to a** `vector`
 
-    static std::vector<double> rotation(double multiplier, std::vector<double> myVector);
+    static std::vector<double> rotation(double multiplier, const std::vector<double>& myVector);
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
