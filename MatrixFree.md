@@ -41,6 +41,7 @@ This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the func
 * **Calculate the inverse of a** `SquareMatrix`   
 * **Solve Ax = b**  
 * **Calculate the null space (kernel) of a** `SquareMatrix`
+
 **Initialize a** `SquareMatrix`
 
     explicit SquareMatrix(int dimension = 1);
