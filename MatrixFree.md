@@ -1,6 +1,6 @@
 # MatrixFree
 
-This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the functions that the `SquareMatrix` class contains and their usage. When the phrase "an nxn matrix" or "an nx1 vector" is read, it means the matrix has dimension n and the vector has n entries, respectively. The word **Usage** shall define how the method is used in the `main()` function. The following methods are currently available for `MatrixFree`; by typing `CTRL-F` and copy-pasting the phrase, an elaboration can be found.
+This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the functions that the `SquareMatrix` class contains and their usage. When the phrase "an nxn matrix" or "an nx1 vector" is read, it means the matrix has dimension n and the vector has n entries, respectively. The word **Usage** shall define how the method is used outside of the library. The following methods are currently available for `MatrixFree`; by typing `CTRL-F` and copy-pasting the phrase, an elaboration can be found.
 
 
 * **Initialize a** `SquareMatrix`  
