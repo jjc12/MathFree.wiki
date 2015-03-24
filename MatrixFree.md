@@ -1,6 +1,45 @@
 # MatrixFree
 
-This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the functions that the `SquareMatrix` class contains and their usage. When the phrase "an nxn matrix" or "an nx1 vector" is read, it means the matrix has dimension n and the vector has n entries, respectively. The word **Usage** shall define how the method is used in the `main()` function.
+This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the functions that the `SquareMatrix` class contains and their usage. When the phrase "an nxn matrix" or "an nx1 vector" is read, it means the matrix has dimension n and the vector has n entries, respectively. The word **Usage** shall define how the method is used in the `main()` function. The following methods are currently available for `MatrixFree`; by typing `CTRL-F` and copy-pasting the phrase, an elaboration can be found.
+
+**Initialize a** `SquareMatrix`
+**Initialize a** `SquareMatrix` **with values of another** `SquareMatrix`
+**Set an existing** `SquareMatrix` **equal to another** `SquareMatrix`
+**Get a** `SquareMatrix`'s **values at a row and column position**
+**Set a** `SquareMatrix`'s **values at a row and column position**
+**Add two** `SquareMatrix` **objects**
+**Add a** `SquareMatrix` **to an existing** `SquareMatrix`
+**Subtract two** `SquareMatrix` **objects**
+**Subtract a** `SquareMatrix` **from an existing** `SquareMatrix`
+**Multiply a** `SquareMatrix` **by a real number**
+**Multiply two** `SquareMatrix` **objects**
+**Multiply a** `SquareMatrix` **by a vector of size nx1**
+**Multiply a** `SquareMatrix` **with an existing** `SquareMatrix`
+**You can combine multiple operands together!** subsection
+**Input values into the** `SquareMatrix` **using the console**
+**Input values into the** `SquareMatrix` **using a file**
+**Display a** `SquareMatrix` **on the console**
+**Get the dimension of a** `SquareMatrix`
+**Get the transpose of a** `SquareMatrix`
+**Add a row to another in the same** `SquareMatrix`
+**Subtract a row from another in the same** `SquareMatrix`
+**Multiply a row in a** `SquareMatrix`
+**Swap a row with another in the same** `SquareMatrix`
+**Get an (n-1)x(n-1) submatrix of a** `SquareMatrix` **by eliminating one row and one column**
+**Translate a** `vector`
+**Apply a horizontal shear to a** `vector`
+**Apply a vertical shear to a** `vector`
+**Apply a horizontal flip to a** `vector`
+**Apply a vertical flip to a** `vector`
+**Apply a squeeze operation to a** `vector`
+**Apply a rotation to a** `vector`
+**Get the row echelon form (REF) of a** `SquareMatrix`
+**Get the row-reduced echelon form (RREF) of a** `SquareMatrix`
+**Get a determinant of a** `SquareMatrix`
+**Check if a** `SquareMatrix` **is linearly independent**
+**Calculate the inverse of a** `SquareMatrix` 
+**Solve Ax = b**
+**Calculate the null space (kernel) of a** `SquareMatrix`
 
 **Initialize a** `SquareMatrix`
 
@@ -92,19 +131,6 @@ This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the func
     SquareMatrix& operator*=(const SquareMatrix& matrix2);
 
 > **Usage** `SquareMatrix newSqMatrix = sqMatrix_one *= sqMatrix_two;` **or** `SquareMatrix newSqMatrix = sqMatrix_one *= sqMatrix_two *= sqMatrix_three;` where `sqMatrix_one`, `sqMatrix_two`, and `sqMatrix_three` are `SquareMatrix` objects. If the objects differ in dimension, the multiplier (the object to the left of the multiply operator) will be returned. Note that the operator `*=` works from right-to-left.
-
-**You can combine multiple operands together!**
-
-Examples (where all of the following are `SquareMatrix` objects) include
-
-1. `SquareMatrix m5 = m1 + m2 - m3 * m4;`
-2. `SquareMatrix m5 = m1 + m2 - m3 * m4;`
-
-If you attempt to perform one of the above binary operands on a newly created object you will receive an error. For example, the line
-
-1. `SquareMatrix m5 = m5 + m5;`
-
-will cause a runtime error (meaning the program will compile but not finish running).
 
 **Input values into the** `SquareMatrix` **using the console**
 
