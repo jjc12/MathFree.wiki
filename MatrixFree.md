@@ -187,7 +187,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
-> **Usage** std::vector<double> myNewVector = SquareMatrix.horizontalShear(7, 6 someVector); where `someVector` is a `vector` of three `doubles` and it is translated 7 units on the x-axis and 6 units on the y-axis.
+> **Usage** `std::vector<double> myNewVector = SquareMatrix.horizontalShear(7, 6 someVector);` where `someVector` is a `vector` of three `doubles` and it is translated 7 units on the x-axis and 6 units on the y-axis.
 
 **Apply a horizontal shear to a** `vector`
 
@@ -195,7 +195,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
-> **Usage** std::vector<double> myNewVector = SquareMatrix.horizontalShear(3, someVector); where `someVector` is a `vector` of three `doubles` and it is sheared horizontally by a factor of three.
+> **Usage** `std::vector<double> myNewVector = SquareMatrix.horizontalShear(3, someVector);` where `someVector` is a `vector` of three `doubles` and it is sheared horizontally by a factor of three.
 
 **Apply a vertical shear to a** `vector`
 
@@ -203,7 +203,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
-> **Usage** std::vector<double> myNewVector = SquareMatrix.verticalShear(3, someVector); where `someVector` is a `vector` of three `doubles` and it is sheared vertically by a factor of three.
+> **Usage** `std::vector<double> myNewVector = SquareMatrix.verticalShear(3, someVector);` where `someVector` is a `vector` of three `doubles` and it is sheared vertically by a factor of three.
 
 
 **Apply a horizontal flip to a** `vector`
@@ -212,7 +212,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
-> **Usage** std::vector<double> myNewVector = SquareMatrix.horizontalFlip(someVector); where `someVector` is a `vector` of three `doubles` and it is reflected across the y-axis.
+> **Usage** `std::vector<double> myNewVector = SquareMatrix.horizontalFlip(someVector);` where `someVector` is a `vector` of three `doubles` and it is reflected across the y-axis.
 
 **Apply a vertical flip to a** `vector`
 
@@ -220,7 +220,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
-> **Usage** std::vector<double> myNewVector = SquareMatrix.verticalFlip(someVector); where `someVector` is a `vector` of three `doubles` and it is reflected across the x-axis.
+> **Usage** `std::vector<double> myNewVector = SquareMatrix.verticalFlip(someVector);` where `someVector` is a `vector` of three `doubles` and it is reflected across the x-axis.
 
 **Apply a squeeze operation to a** `vector`
 
@@ -228,7 +228,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
-> **Usage** std::vector<double> myNewVector = SquareMatrix.squeezeMap(1.2, someVector); where `someVector` is a `vector` of three `doubles` and it is "squeezed" by a factor of 1.2.
+> **Usage** `std::vector<double> myNewVector = SquareMatrix.squeezeMap(1.2, someVector);` where `someVector` is a `vector` of three `doubles` and it is "squeezed" by a factor of 1.2.
 
 **Apply a rotation to a** `vector`
 
@@ -236,7 +236,7 @@ will cause a runtime error (meaning the program will compile but not finish runn
 
 > Since the function is declared `static`, no `SquareMatrix` object is needed (see below). Note: These are transformations using homogenous co-ordinates, so a 2-dimensional vector (x, y) is re-presented with a three-dimensional vector (x, y, 1). This allows translations. 
 
-> **Usage** std::vector<double> myNewVector = SquareMatrix.rotation(30, someVector); where `someVector` is a vector of three `doubles` and it is rotated at a 30-degree angle.
+> **Usage** `std::vector<double> myNewVector = SquareMatrix.rotation(30, someVector);` where `someVector` is a vector of three `doubles` and it is rotated at a 30-degree angle.
 
 **Get the row echelon form (REF) of a** `SquareMatrix`
 
