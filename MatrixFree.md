@@ -305,9 +305,9 @@ This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the func
 
     std::vector<double> xVec(std::vector<double> bVec);
 
-> Finds the solution to the linear system. If the parameter vector has a different number of entries than `A`'s number of columns (where `A` is of type `SquareMatrix`, the result will be a 1-dimension zero vector with n entries. If there is no solution, a 1-dimension zero vector will also be returned. If there is more than one solution, the free variable will be set to one, and you'll receive the kernel of the matrix.
+> Finds the solution to the linear system. If the parameter vector has a different number of entries than `SquareMatrix A`'s dimensions, or if there is no solution, the result will be a `vector` with `dimension` number of zeros. If there is more than one solution, the free variable will be set to one, and you'll receive the kernel of the matrix.
 
-> **Usage** `std::vector<double> solutionVector = A*x;` where `A` is a `SquareMatrix` and `x` is a `vector` of doubles. The `solutionVector` will be in the form 1xn, also known as the transpose of the solution.
+> **Usage** `std::vector<double> solutionVector = A.xVec(std::vector<double> {2, 7});` where `A` is a `SquareMatrix`. The `solutionVector` will be in the form 1xn, also known as the transpose of the solution. Alternatively, `std::vector<double> solutionVector = A.xVec(bVec)` where `bVec` is a `vector` of `double`s works.
 
 **Calculate the null space (kernel) of a** `SquareMatrix`
 
