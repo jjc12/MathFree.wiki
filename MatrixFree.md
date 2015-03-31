@@ -45,7 +45,8 @@ This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the func
 
     explicit SquareMatrix(int dimension = 1);
     explicit SquareMatrix(double&& dimension) = delete;
-    explicit SquareMatrix(float&& dimension) = delete;  
+    explicit SquareMatrix(float&& dimension) = delete; 
+    explicit SquareMatrix(char&& dimension) = delete; 
 
 > Declare a `SquareMatrix` with an integer dimension. If the dimension is less than one, the `SquareMatrix` will have a dimension of one. The keyword `explicit` means that you must use parentheses to initialize the `SquareMatrix` and not an equal sign. If the dimension is not an integer, the program won't run. This is because the `delete` keyword on the last two functions implies that if the parameter is not an integer, it won't create the function.
 
