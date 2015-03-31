@@ -64,7 +64,7 @@ This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the func
 
     SquareMatrix operator=(const SquareMatrix& m);
 
-> Set a `SquareMatrix` equal to another `SquareMatrix`. The `SquareMatrix` on the left side of the equation will also have the same dimensions as the matrix on the right side of the equation.
+> Set a `SquareMatrix` equal to another `SquareMatrix`. The `SquareMatrix` on the left side of the equation will also have the same dimensions as the matrix on the right side of the equation, and all previous data of the matrix on the left-hand side of the equation will be lost.
 
 > **Usage** `sqMatrix_one` = `sqMatrix_two;` **or** `sqMatrix_one` = `sqMatrix_two` = `sqMatrix_three;` where `sqMatrix_one`, `sqMatrix_two`, and `sqMatrix_three` is of type `SquareMatrix`. Note that the assignment operator `=` works from right-to-left.
 
