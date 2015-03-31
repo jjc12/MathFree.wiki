@@ -145,7 +145,7 @@ This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the func
 
 > *Make sure the file is in the same directory as your `.cpp` and `.h` files. Also, make sure that only numbers are included in the files, or you'll receive an error. The numbers should be separated by spaces. 
 
-> For example, suppose you had a file (in the same directory as your `.cpp` and `.h` file) called "matfile.txt" with the line "3 4 5 64 4 3 2 2 3 10". Initializing a `SquareMatrix yourMatrix(3)` followed by the line `yourMatrix.txt` would create the matrix with the values `3, 4, 5; 64, 4, 3; 2, 2, 3` (where comma separates row elements and a semicolon indicates a new row). Initializing a `SquareMatrix yourMatrix(4)` followed by the same line creates `3, 4, 5, 64; 4, 3, 2, 2; 3, 0, 0, 0; 0, 0, 0, 0`.
+> For example, suppose you had a file (in the same directory as your `.cpp` and `.h` file) called "matfile.txt" with the line "3 4 5 64 4 3 2 2 3 10". Initializing a `SquareMatrix yourMatrix(3)` followed by the line `yourMatrix.txt` would create the matrix with the values `3, 4, 5; 64, 4, 3; 2, 2, 3` (where comma separates row elements and a semicolon indicates a new row). Initializing a `SquareMatrix yourMatrix(4)` followed by the same line creates `3, 4, 5, 64; 4, 3, 2, 2; 3, 0, 0, 0; 0, 0, 0, 0`. Initializing a `SquareMatrix yourMatrix(2)` followed by the same line creates `3, 4; 5, 64;` and discards all other data.
 
 > **Usage** `yourMatrix.fileInput();` where `yourMatrix` is a `SquareMatrix`.
 
