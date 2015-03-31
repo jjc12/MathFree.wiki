@@ -16,7 +16,6 @@ This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the func
 * **Multiply two** `SquareMatrix` **objects**  
 * **Multiply a** `SquareMatrix` **by a vector of size nx1**  
 * **Multiply a** `SquareMatrix` **with an existing** `SquareMatrix`  
-* **You can combine multiple operands together!** subsection  
 * **Input values into the** `SquareMatrix` **using the console**  
 * **Input values into the** `SquareMatrix` **using a file**  
 * **Display a** `SquareMatrix` **on the console**  
