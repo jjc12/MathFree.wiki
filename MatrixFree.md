@@ -71,7 +71,7 @@ This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the func
 
 **Compare two** `SquareMatrix` **objects**  
 
-    `bool operator==(const SquareMatrix& m);`
+    `bool operator==(const SquareMatrix& m) const;`
 
 > For usage with conditionals, i.e. in `if` statements or `for`, while`, or `do-while` loops.
 
