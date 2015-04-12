@@ -5,7 +5,8 @@ This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the func
 
 * **Initialize a** `SquareMatrix`  
 * **Initialize a** `SquareMatrix` **with values of another** `SquareMatrix`  
-* **Set an existing** `SquareMatrix` **equal to another** `SquareMatrix`  
+* **Set an existing** `SquareMatrix` **equal to another** `SquareMatrix`
+* **Compare two** `SquareMatrix` **objects**  
 * **Get a** `SquareMatrix`'s **values at a row and column position**  
 * **Set a** `SquareMatrix`'s **values at a row and column position**  
 * **Add two** `SquareMatrix` **objects**  
@@ -67,6 +68,14 @@ This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the func
 > Set a `SquareMatrix` equal to another `SquareMatrix`. The `SquareMatrix` on the left side of the equation will also have the same dimensions as the matrix on the right side of the equation, and all previous data of the matrix on the left-hand side of the equation will be lost.
 
 > **Usage** `sqMatrix_one` = `sqMatrix_two;` **or** `sqMatrix_one` = `sqMatrix_two` = `sqMatrix_three;` where `sqMatrix_one`, `sqMatrix_two`, and `sqMatrix_three` is of type `SquareMatrix`. Note that the assignment operator `=` works from right-to-left.
+
+* **Compare two** `SquareMatrix` **objects**  
+
+    `bool operator==(const SquareMatrix& m);`
+
+> For usage with conditionals, i.e. in `if` statements or `for`, while`, or `do-while` loops.
+
+>**Usage** `if(m1 == m2) {std::cout << "These matrices are equal" << std::endl}` where `m1`, `m2` are `SquareMatrix` objects.
 
 **Get a** `SquareMatrix`'s **values at a row and column position**
 
