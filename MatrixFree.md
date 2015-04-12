@@ -69,7 +69,7 @@ This is the MatrixFree's `SquareMatrix` user guide. Displayed below are the func
 
 > **Usage** `sqMatrix_one` = `sqMatrix_two;` **or** `sqMatrix_one` = `sqMatrix_two` = `sqMatrix_three;` where `sqMatrix_one`, `sqMatrix_two`, and `sqMatrix_three` is of type `SquareMatrix`. Note that the assignment operator `=` works from right-to-left.
 
-* **Compare two** `SquareMatrix` **objects**  
+**Compare two** `SquareMatrix` **objects**  
 
     `bool operator==(const SquareMatrix& m);`
 
